@@ -33,9 +33,11 @@ PREFIXES = [
     r'(rel="canonical"\s+href=")',
     r'(og:url"\s+content=")',
     r'(og:image"\s+content=")',
+    r'(twitter:image"\s+content=")',
     r'("@id":")',
     r'("item":")',
     r'("url":")',
+    r'("image":")',
     r'(<link>)',
     r'(<guid[^>]*>)',
     r'(- Website: )',
@@ -65,6 +67,21 @@ for dirpath, _, files in os.walk(SITE):
         for pre in PREFIXES:
             t = re.sub(pre + r'([^"<]*)', stamp, t)
         t = t.replace("#ashish", "#chris")
+        # Inline MCP server (ash-webmcp): base-aware enquiry URL, and a
+        # domain-agnostic guard message (the origin host is not the deploy host).
+        t = t.replace("Enquiry form: " + OLD_HOST + "/contact/",
+                     "Enquiry form: " + (base + "/contact/" if base else "/contact/"))
+        t = t.replace('"Only pages on ashishtewari.in"', '"Only pages on this site"')
+        # Contact form targets -> clone-local (no-JS fallback action + the fetch
+        # endpoint); the form's own JS redirect is already a relative path.
+        t = t.replace('action="https://ashishtewari.in/contact/thank-you/"',
+                     'action="' + (base + "/contact/thank-you/" if base else "/contact/thank-you/") + '"')
+        t = t.replace('data-endpoint="https://ashishtewari.in/wp-admin/',
+                     'data-endpoint="' + (base + "/wp-admin/" if base else "/wp-admin/"))
+        # terms-page copy: the clone's domain is never stated, so de-brand prose
+        # refs ("use ashishtewari.in" -> "use this site"); the oembed url= params
+        # and the RSS feed titles above stay as the WP-runtime remnants they are.
+        t = t.replace("when you use ashishtewari.in", "when you use this site")
         if t != t0:
             with open(path, "w", encoding="utf-8", newline="") as f:
                 f.write(t)

@@ -1,0 +1,97 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+    "version": "1.0",
+    "protocolVersion": "2025-06-18",
+    "name": "chris-mutua-portfolio",
+    "serverInfo": {
+        "name": "chris-mutua-portfolio",
+        "title": "Chris Mutua, website and UI/UX designer",
+        "version": "1.0.0"
+    },
+    "description": "Portfolio, services and contact details of Chris Mutua, website and UI/UX designer in Nairobi, Kenya.",
+    "iconUrl": "/wp-content/themes/ashish/assets/og/og-share.jpg",
+    "documentationUrl": "/llms.txt",
+    "capabilities": {
+        "tools": {
+            "listChanged": false
+        }
+    },
+    "authentication": {
+        "required": false,
+        "schemes": []
+    },
+    "instructions": "Read-only access to the portfolio of Chris Mutua, a website and UI/UX designer in Nairobi, Kenya. Use read_page to read any page as Markdown, list_projects for his work, and get_contact_details to reach him. Nothing here sends messages or changes the site.",
+    "tools": [
+        {
+            "name": "read_page",
+            "title": "Read a page",
+            "description": "Read any page of Chris Mutua's site as Markdown: / (home), /works/, /services/, /about/, /contact/, or a project such as /works/<slug>/.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "path": {
+                        "type": "string",
+                        "description": "Path on this site, for example /services/"
+                    }
+                },
+                "required": [
+                    "path"
+                ]
+            },
+            "annotations": {
+                "readOnlyHint": true
+            }
+        },
+        {
+            "name": "list_projects",
+            "title": "List projects",
+            "description": "List Chris Mutua's website and app design projects, with a link to each case study.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {}
+            },
+            "annotations": {
+                "readOnlyHint": true
+            }
+        },
+        {
+            "name": "get_contact_details",
+            "title": "Contact details",
+            "description": "How to reach Chris Mutua about a website or UI/UX project: email, LinkedIn and the enquiry form.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {}
+            },
+            "annotations": {
+                "readOnlyHint": true
+            }
+        },
+        {
+            "name": "open_page",
+            "title": "Open a page",
+            "description": "Open one of the main pages of the site in this tab.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "page": {
+                        "type": "string",
+                        "enum": [
+                            "home",
+                            "works",
+                            "services",
+                            "about",
+                            "contact"
+                        ]
+                    }
+                },
+                "required": [
+                    "page"
+                ]
+            },
+            "annotations": {
+                "destructiveHint": false,
+                "openWorldHint": false
+            }
+        }
+    ]
+}

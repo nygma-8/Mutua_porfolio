@@ -5,6 +5,6 @@ Content-Signal: search=yes, ai-input=yes, ai-train=no
 Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: /wp-sitemap.xml
+Sitemap: /sitemap.xml
 
 # MCP server: /.well-known/mcp/server-card.json

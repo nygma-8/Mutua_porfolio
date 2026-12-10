@@ -23,6 +23,8 @@ REPL = [
     ("teams in four countries", "teams on four continents"),
     # 4b. llms.txt location line (origin owner was Noida-based; Chris is Nairobi-based)
     ("based in Noida, India", "based in Nairobi, Kenya"),
+    # 4b2. llms.txt "Location:" bullet (different phrasing 4b misses)
+    ("Location: Noida, India", "Location: Nairobi, Kenya"),
     # 4c. llms.txt stats line (origin-era "45 websites are live" -> verified case-study count)
     ("45 websites are live, built on Astro (18), Wix Studio (13), WordPress (5), Shopify (3), Custom code (3), Framer (2), Next.js (1), plus 1 UI/UX case study.",
      "The portfolio documents 47 project case studies across website design and redesign, e-commerce, brand and motion work."),
