@@ -1,0 +1,84 @@
+# Chris Mutua
+
+> Chris Mutua is a professional website and UI/UX designer based in Noida, India. He designs websites and interfaces from a blank page, plans structure, wireframes and user flows, and builds them fast and accessible for brands, founders and creators, working mostly with clients in Kenya, Africa, the United States, the United Kingdom, Europe, the Middle East and Asia. 45 websites are live, built on Astro (18), Wix Studio (13), WordPress (5), Shopify (3), Custom code (3), Framer (2), Next.js (1), plus 1 UI/UX case study.
+
+- Website: https://ashishtewari.in/
+- Email: mutuachris02@gmail.com
+- LinkedIn: https://www.linkedin.com/in/chris-mutua-
+- Location: Noida, India. Works remotely with clients worldwide, across time zones.
+- Currently: designer at Visuvate (2025 to present).
+
+## Services
+
+- [Web design](https://ashishtewari.in/services/#websites): custom websites designed from a blank page for clarity, structure and intent.
+- [Development](https://ashishtewari.in/services/#redesign): pixel-perfect builds that load fast and launch with a CMS the client can run.
+- [E-commerce](https://ashishtewari.in/services/#ecommerce): stores that sell the product properly, from product pages to checkout.
+- [UI/UX](https://ashishtewari.in/services/#brand-motion): structure, wireframes and flows grounded in how visitors actually behave.
+- [Care and support](https://ashishtewari.in/services/#care): updates, speed and technical support after launch.
+
+## Working together
+
+- Most websites are completed in 2 to 6 weeks, depending on pages, design direction and features.
+- Every project gets a written quote after the first call.
+- Budget ranges on the enquiry form: in India from ₹40,000 (₹40,000 to ₹75,000, ₹75,000 to ₹1,25,000, ₹1,25,000 to ₹2,00,000, above ₹2,00,000); elsewhere from $350 ($350 to $800, $800 to $1,500, $1,500 to $3,000, above $3,000).
+- Start a project: https://ashishtewari.in/contact/
+
+## Pages
+
+- [Home](https://ashishtewari.in/): overview, selected work, process and FAQ.
+- [Work](https://ashishtewari.in/works/): every project, filterable by platform.
+- [Services](https://ashishtewari.in/services/): the five services in detail.
+- [About](https://ashishtewari.in/about/): background, approach and résumé.
+- [Contact](https://ashishtewari.in/contact/): a four-step project enquiry.
+
+## Websites
+
+- [Amble](https://ashishtewari.in/works/amble/): eCommerce, 11 pages on Shopify. Amble is an online shoe store with a 75-style catalogue, built around one idea: the shoe carries all the colour.
+- [Ardor](https://ashishtewari.in/works/ardor/): Agency, 6 pages on Astro. A website for an independent marketing agency in Amsterdam, built around one portrait, one headline and the number each case moved.
+- [Atra](https://ashishtewari.in/works/atra/): Hospitality, 9 pages on Astro. Atra is the website of an electric grand-tourer hire company with one-way hire between five French branches, from Cherbourg to Cannes.
+- [Aune](https://ashishtewari.in/works/aune/): eCommerce, 11 pages on Shopify. Aune is an online skincare store for 73 Atlantic formulas, numbered in lab order with every dose printed on the bottle.
+- [Auro](https://ashishtewari.in/works/auro/): eCommerce, 5 pages on Wix Studio. auro is a home energy installer's website for solar panels, batteries and EV charging, with a shop, a roof estimator, a live day simulator and a survey calendar.
+- [Dar Zilal](https://ashishtewari.in/works/dar-zilal/): Hospitality, 8 pages on Astro. A website for a palace hotel on a private lagoon in Jumeirah, Dubai: seventy-four rooms and eleven villas, three tables, a hammam under a dome of stars and a four-step reservation flow.
+- [Fennick](https://ashishtewari.in/works/fennick/): Hospitality, 6 pages on Astro. Fennick is the website of a Cheltenham botanic garden with four climates under glass and forty acres outside, with visit details, Orchid Weeks, membership and a journal.
+- [Fettle](https://ashishtewari.in/works/fettle/): Construction, 5 pages on Astro. Fettle is the website of a Leeds home-services firm for plumbing, heating, electrics and repairs, with prices agreed first, a £16 care plan and the team who come to the door.
+- [Halcy](https://ashishtewari.in/works/halcy/): eCommerce, 10 pages on Shopify. Halcy is an online clothing store for one hundred pieces in nine calm colours, knitted at six family mills near Porto.
+- [Holm](https://ashishtewari.in/works/holm/): Hospitality, 8 pages on Astro. Holm is the website of a hotel on Sunset Boulevard in West Hollywood, with rooms that face the city or the hills, a Garden Room restaurant, the Baths and event spaces.
+- [Linnet](https://ashishtewari.in/works/linnet/): Healthcare, 7 pages on Astro. Linnet is the website for a family medicine practice in Portland with two clinics, 14 clinicians and every self-pay price on the page.
+- [Loudwell](https://ashishtewari.in/works/loudwell/): Agency, 6 pages on Astro. A website for an independent marketing agency in London, built around one portrait, one headline and the number each case moved.
+- [Oriel](https://ashishtewari.in/works/oriel/): Blog, 10 pages on Astro. Oriel is an online magazine with 13 stories in five sections, a print issue, a podcast and a Sunday newsletter.
+- [Tarn](https://ashishtewari.in/works/tarn/): SaaS, 8 pages on Astro. Tarn is a website for a cash-flow forecasting product for small and mid-size businesses.
+- [Orvel](https://ashishtewari.in/works/orvel/): Agency, 6 pages on Custom code. An independent brand and digital studio wanted a site that behaves like its work.
+- [Averleigh](https://ashishtewari.in/works/averleigh/): Sports, 7 pages on Astro. A private members’ club in the High Weald needed a website that suits a membership of 340: the course shown properly, visiting golf by arrangement, and joining by introduction rather than by application form.
+- [Norholm Freight](https://ashishtewari.in/works/norholm-freight/): Corporate, 7 pages on Astro. A Felixstowe freight forwarder running containers since 1974 had a site that said little about price or progress.
+- [Upwell](https://ashishtewari.in/works/upwell/): Agency, 5 pages on Astro. A growth agency that makes the creative and buys the media wanted a site that proves both at once.
+- [Aveline Dental](https://ashishtewari.in/works/aveline-dental/): Healthcare, 6 pages on WordPress. A dental studio needed a website that removes the two things patients dread before a visit: not knowing what it will cost and not knowing what will happen.
+- [Stillroom](https://ashishtewari.in/works/stillroom/): Healthcare, 8 pages on Astro. Stillroom is a website for a therapy practice in Stockbridge, Edinburgh.
+- [Parley](https://ashishtewari.in/works/parley/): Corporate, 8 pages on Astro. A BPO that runs customer support, trust and safety and back office for consumer brands wanted a site that sounds like the people it hires.
+- [Ellery Kowal](https://ashishtewari.in/works/ellery-kowal/): Legal, 7 pages on Astro. A Chicago business law firm with 41 lawyers needed a website that earns a general counsel’s trust before the first call: who leads a matter, how it is billed, what past results look like, and a conflict check that does not feel like a form wall.
+- [Photofolio](https://ashishtewari.in/works/photofolio/): Creative, 6 pages on Astro. Photofolio is a photography portfolio website for a portrait, family, event and wedding photographer.
+- [Tubwell](https://ashishtewari.in/works/tubwell/): eCommerce, 5 pages on WordPress. A neighbourhood groomer needed a website that answers the questions owners are nervous about before booking: what it costs for my dog, how the pet is dried, and who is holding the scissors.
+- [Halden Roofing](https://ashishtewari.in/works/halden-roofing/): Construction, 9 pages on WordPress. A family-run roofing company needed a website that earns trust before the first site visit.
+- [Horizone](https://ashishtewari.in/works/horizone/): eCommerce, 13 pages on WordPress. Horizone is a car-rental booking site designed and built end to end — a full-screen hero with the search bar, a filterable fleet of 26 cars, car pages with live pricing, checkout and an account area, so a visitor goes from idea to confirmed trip on one site.
+- [Forma](https://ashishtewari.in/works/forma/): SaaS, 12 pages on Custom code. A SaaS marketing site is judged on completeness, not just its hero — a buyer wants to see pricing, integrations, and security posture before they trust a product with their team's data, and most landing-page demos stop at the homepage.
+- [Alvara House](https://ashishtewari.in/works/alvara-house/): Real Estate, 16 pages on Next.js. A sixteen-page property site built from scratch in Next.js, with a complete light and dark treatment.
+- [Ines Calder](https://ashishtewari.in/works/ines-calder/): Corporate, 7 pages on WordPress. Executive coaching is sold on trust, and most coach websites offer a headshot, a wall of quotes and a contact form.
+- [Wrenmoor Heath](https://ashishtewari.in/works/wrenmoor-heath/): Sports, 7 pages on Astro. A private heathland club wanted a website that works as hard as its starter.
+- [Ironwood](https://ashishtewari.in/works/ironwood/): Construction, 9 pages on Framer. Ironwood is a premium construction company website designed to showcase exceptional craftsmanship through a refined digital experience.
+- [Longitude Society](https://ashishtewari.in/works/longitude-society/): Agency, 6 pages on Custom code. A travel brand that sells bespoke planning has nothing to show but photographs everyone else also has.
+- [Meridian eCom](https://ashishtewari.in/works/meridian-ecom/): eCommerce, 8 pages on Wix Studio. Meridian is a premium eCommerce experience for a Swiss watchmaker, presenting mechanical timepieces across men's, women's, sports, and smart collections through a refined, gallery-like shopping flow built for a slower, more considered kind of browsing.
+- [Aesthica](https://ashishtewari.in/works/aesthica/): Creative, 8 pages on Wix Studio. Aesthica is a minimal, design-forward portfolio website crafted for creative studios and individuals who value clarity and refined aesthetics.
+- [Avara](https://ashishtewari.in/works/avara/): Fitness, 6 pages on Wix Studio. Avara is a modern yoga studio website designed to create a calm and welcoming digital experience.
+- [Kingswell Law](https://ashishtewari.in/works/kingswell-law/): Legal, 9 pages on Framer. Kingswell Law is a premium law firm website designed to establish authority, trust, and client confidence through a sophisticated and commanding digital experience.
+- [ShowIn](https://ashishtewari.in/works/showin/): Creative, 4 pages on Wix Studio. Showin is a bold, high-contrast portfolio website crafted for creative professionals.
+- [Lumora](https://ashishtewari.in/works/lumora/): Agency, 9 pages on Wix Studio. Lumora is a creative agency website designed to convey elegance and modernity through seamless layouts, refined typography, and immersive visuals.
+- [Agency](https://ashishtewari.in/works/agency/): Agency, 10 pages on Wix Studio. Agency is a complete digital agency website that highlights creative services through modern design, strategic content, and seamless user experience.
+- [Green Earth](https://ashishtewari.in/works/green-earth/): Blog, 4 pages on Wix Studio. GreenEarth is a sustainability-focused website designed to promote environmental awareness and action.
+- [Restra](https://ashishtewari.in/works/restra/): Restaurant, 5 pages on Wix Studio. Restra is a modern, premium restaurant website built on Wix Studio, designed to create an elegant digital experience that reflects the ambience and quality of the restaurant.
+- [Evercraft](https://ashishtewari.in/works/evercraft/): Creative, 5 pages on Wix Studio. EverCraft is a modern and elegant portfolio website created for a digital designer.
+- [Future Flow](https://ashishtewari.in/works/future-flow/): Corporate, 6 pages on Wix Studio. Future Flow is a modern finance-focused website designed to deliver clarity, trust, and confidence through a clean and structured digital experience.
+- [Watches](https://ashishtewari.in/works/watches/): eCommerce, 5 pages on Wix Studio. Watches is a modern eCommerce website designed to provide a seamless shopping experience for luxury and smart timepieces.
+- [Launchfolio](https://ashishtewari.in/works/launchfolio/): Creative, 4 pages on Wix Studio. Launchfolio is a modern personal portfolio website designed for creative professionals.
+
+## UI/UX case studies
+
+- [Samay](https://ashishtewari.in/works/samay/): Healthcare, 40 screens. An iOS app that helps people in India book the right doctor and skip the waiting room.

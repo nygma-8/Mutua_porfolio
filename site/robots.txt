@@ -1,0 +1,10 @@
+# Content signals (https://contentsignals.org/): search = search indexes and links,
+# ai-input = reading pages to answer a question, ai-train = training or fine-tuning AI models.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://ashishtewari.in/wp-sitemap.xml
+
+# MCP server: https://ashishtewari.in/.well-known/mcp/server-card.json
