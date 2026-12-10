@@ -120,4 +120,19 @@ with ThreadPoolExecutor(max_workers=8) as ex:
 print(f"assets done: {aok} ok, {afail} failed/404")
 for r, e in errors[:20]:
     print("  ERR", r, e)
+
+# ---------- 5. JS-built frame sprites (canvas draws them at runtime; HTML crawl misses them) ----------
+# Hero character: <canvas data-turn="img/ah/turn-ps/"> loads turn-ps/00.webp..69.webp via new Image()
+FRAMES = os.path.join(OUT, "wp-content", "themes", "ashish", "assets", "img", "ah", "turn-ps")
+os.makedirs(FRAMES, exist_ok=True)
+fok = 0
+for i in range(70):
+    dst = os.path.join(FRAMES, f"{i:02d}.webp")
+    if not os.path.exists(dst):
+        try:
+            fetch(f"{ROOT}/wp-content/themes/ashish/assets/img/ah/turn-ps/{i:02d}.webp", dst)
+            fok += 1
+        except Exception:
+            print(f"  FRAME MISS {i:02d}.webp")
+print(f"frame sprites: {fok} fetched (70 total expected)")
 print("mirror complete:", OUT)
