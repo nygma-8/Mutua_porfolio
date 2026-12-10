@@ -1,0 +1,7 @@
+# Cloudflare Pages configuration for a prebuilt static site.
+# Build command: python scripts/check_links.py  (or `npm run build`) — validates
+# every internal reference resolves; site/ is the already-built output, so the
+# "build" step is a validation gate rather than a compile.
+name = "chris-mutua-portfolio"
+pages_build_output_dir = "site"
+compatibility_date = "2026-12-10"
