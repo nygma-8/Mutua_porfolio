@@ -62,7 +62,7 @@ cd MyPortfolio
 
 ### Re-mirroring the origin (optional)
 
-`scripts/clone_site.py` and `scripts/customize.py` read the sitemap and `llms.txt` captured during the original reverse-engineering pass, stored outside the repo at `C:\Users\ADMIN\ashishtewari-re\raw\`. Only needed if you want to refresh the mirror from the origin.
+`scripts/clone_site.py` and `scripts/customize.py` read the sitemap and `llms.txt` captured during the original reverse-engineering pass; the cache location and the production domain live in `scripts/site_config.json` (template: `scripts/site_config.example.json`). `raw_dir` points at that mirror cache outside the repo; `site_url` is the domain that `scripts/apply_domain.py` stamps into canonical, og:url, og:image, JSON-LD and RSS links — leave it empty for relative refs until the Cloudflare Pages project exists, then set it (temporary `*.pages.dev` or a custom domain) and re-run `python scripts/apply_domain.py`.
 
 ## Local development
 

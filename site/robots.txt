@@ -5,6 +5,6 @@ Content-Signal: search=yes, ai-input=yes, ai-train=no
 Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: https://ashishtewari.in/wp-sitemap.xml
+Sitemap: /wp-sitemap.xml
 
-# MCP server: https://ashishtewari.in/.well-known/mcp/server-card.json
+# MCP server: /.well-known/mcp/server-card.json

@@ -11,7 +11,13 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 ROOT = "https://ashishtewari.in"
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root (script lives in scripts/)
 OUT = os.path.join(HERE, "site")
-SITEMAP_JSON = r"C:\Users\ADMIN\ashishtewari-re\raw\sitemap-urls.json"
+_CFG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site_config.json")
+with open(_CFG_PATH, encoding="utf-8") as _f:
+    CFG = json.load(_f) if os.path.exists(_CFG_PATH) else {}
+RAW = CFG.get("raw_dir") or os.environ.get("RE_RAW_DIR") or ""
+if not RAW:
+    sys.exit("site_config.json: set raw_dir to the mirror cache from the reverse-engineering pass")
+SITEMAP_JSON = os.path.join(RAW, "sitemap-urls.json")
 
 os.makedirs(OUT, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (clone-mirror)"}

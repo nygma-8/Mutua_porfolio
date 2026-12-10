@@ -23,6 +23,9 @@ REPL = [
     ("teams in four countries", "teams on four continents"),
     # 4b. llms.txt location line (origin owner was Noida-based; Chris is Nairobi-based)
     ("based in Noida, India", "based in Nairobi, Kenya"),
+    # 4c. llms.txt stats line (origin-era "45 websites are live" -> verified case-study count)
+    ("45 websites are live, built on Astro (18), Wix Studio (13), WordPress (5), Shopify (3), Custom code (3), Framer (2), Next.js (1), plus 1 UI/UX case study.",
+     "The portfolio documents 47 project case studies across website design and redesign, e-commerce, brand and motion work."),
     # 5. Full name
     ("Ashish Tewari", "Chris Mutua"),
     # 6. CV download attribute (file path stays until Chris's CV replaces it)
@@ -62,7 +65,13 @@ for k, v in total.items():
     print(f"  {v:5d}  {k}")
 
 # llms.txt + robots.txt into site/ (AI layer, same replacements)
-src = r"C:\Users\ADMIN\ashishtewari-re\raw\llms.txt"
+_CFG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site_config.json")
+with open(_CFG_PATH, encoding="utf-8") as _f:
+    CFG = json.load(_f) if os.path.exists(_CFG_PATH) else {}
+_RAW = CFG.get("raw_dir") or os.environ.get("RE_RAW_DIR") or ""
+if not _RAW:
+    raise SystemExit("site_config.json: set raw_dir to the mirror cache from the reverse-engineering pass")
+src = os.path.join(_RAW, "llms.txt")
 t = open(src, encoding="utf-8").read()
 t2, _ = apply(t)
 open(os.path.join(SITE, "llms.txt"), "w", encoding="utf-8", newline="\n").write(t2)
