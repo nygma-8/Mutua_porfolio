@@ -21,3 +21,6 @@ desktop.ini
 # Local QA screenshots (kept on disk, not published)
 qa/
 scripts/site_config.json
+
+# Third-party case studies: local-only until publication rights confirmed
+site/works/

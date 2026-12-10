@@ -32,6 +32,7 @@ KNOWN_ORIGIN_GAPS = {
 missing = []
 endpoints = []
 gaps = []
+pending = []
 checked = 0
 
 
@@ -49,6 +50,11 @@ def consider(page, ref, kind):
     else:
         target = os.path.normpath(os.path.join(os.path.dirname(page), ref))
     if os.path.isfile(target) or os.path.isfile(os.path.join(target, "index.html")):
+        return
+    if ref.startswith("/works/"):
+        # case studies stay unpushed until publication rights are confirmed;
+        # refs to them are pending, not broken (the Pages tree lacks the dirs)
+        pending.append((os.path.relpath(page, SITE), ref))
         return
     if "." not in os.path.basename(target):
         # extension-less refs are runtime endpoints (e.g. /wp-json/oembed/...)
@@ -80,6 +86,9 @@ print(f"missing file refs: {len(missing)}")
 for page, ref, kind in missing[:20]:
     print(f"  MISS [{kind}] {page}: {ref}")
 print(f"endpoint-style refs (endpoints/placeholders, not files): {len(endpoints)}")
+print(f"pending publication refs (case studies not in this tree): {len(pending)}")
+for page, ref in pending[:5]:
+    print(f"  PEND {page}: {ref}")
 print(f"known origin gaps (500/404 upstream, kept faithful): {len(gaps)}")
 for page, ref in gaps:
     print(f"  GAP {page}: {ref}")

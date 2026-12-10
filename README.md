@@ -51,6 +51,15 @@ MyPortfolio/
 
 > **Why no `src/`, `components/`, `pages/` or bundler?** The site ships prebuilt HTML — the framework conventions are inherited from the Astro build on the origin, and `site/` *is* its output directory. Forcing a Vite/Next-style source tree onto a static mirror would add machinery without changing a single rendered pixel, so the repo keeps the mirror's own convention: publishable output at `site/`, tooling in `scripts/`.
 
+### Case studies (publication hold)
+
+The 47 third-party case studies under `site/works/` are kept **local-only** until their
+ownership and publication rights are confirmed: the directory is gitignored, so the pushed
+tree and the Cloudflare Pages build exclude them. References to unpublished case studies are
+reported as `PEND` (pending) by `scripts/check_links.py` instead of failing the build.
+To publish them later: delete the `site/works/` line from `.gitignore`, run
+`git add site/works`, and commit.
+
 ## Installation
 
 Requirements: **Python 3.8+** (any OS). No package installation needed — the site has zero runtime dependencies.
