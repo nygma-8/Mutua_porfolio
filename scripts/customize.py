@@ -21,6 +21,8 @@ REPL = [
      "Kenya, Africa, the United States, the United Kingdom, Europe, the Middle East and Asia"),
     # 4. Hero trust badge: four countries -> four continents (Kenya/Asia make continents accurate)
     ("teams in four countries", "teams on four continents"),
+    # 4b. llms.txt location line (origin owner was Noida-based; Chris is Nairobi-based)
+    ("based in Noida, India", "based in Nairobi, Kenya"),
     # 5. Full name
     ("Ashish Tewari", "Chris Mutua"),
     # 6. CV download attribute (file path stays until Chris's CV replaces it)

@@ -1,6 +1,6 @@
 # Chris Mutua
 
-> Chris Mutua is a professional website and UI/UX designer based in Noida, India. He designs websites and interfaces from a blank page, plans structure, wireframes and user flows, and builds them fast and accessible for brands, founders and creators, working mostly with clients in Kenya, Africa, the United States, the United Kingdom, Europe, the Middle East and Asia. 45 websites are live, built on Astro (18), Wix Studio (13), WordPress (5), Shopify (3), Custom code (3), Framer (2), Next.js (1), plus 1 UI/UX case study.
+> Chris Mutua is a professional website and UI/UX designer based in Nairobi, Kenya. He designs websites and interfaces from a blank page, plans structure, wireframes and user flows, and builds them fast and accessible for brands, founders and creators, working mostly with clients in Kenya, Africa, the United States, the United Kingdom, Europe, the Middle East and Asia. 45 websites are live, built on Astro (18), Wix Studio (13), WordPress (5), Shopify (3), Custom code (3), Framer (2), Next.js (1), plus 1 UI/UX case study.
 
 - Website: https://ashishtewari.in/
 - Email: mutuachris02@gmail.com
