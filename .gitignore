@@ -1,0 +1,22 @@
+# Dependencies / build caches
+node_modules/
+dist/
+.wrangler/
+
+# Environment & local machine configuration
+.env
+.env.*
+!.env.example
+
+# Logs & temp files
+*.log
+__pycache__/
+*.pyc
+
+# OS droppings
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local QA screenshots (kept on disk, not published)
+qa/

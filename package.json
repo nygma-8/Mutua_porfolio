@@ -1,0 +1,11 @@
+{
+  "name": "chris-mutua-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio website for Chris Mutua (website & UI/UX designer, Nairobi) — static production site served from site/.",
+  "scripts": {
+    "serve": "python -m http.server 8080 --directory site",
+    "validate": "python scripts/check_links.py",
+    "build": "python scripts/check_links.py"
+  }
+}

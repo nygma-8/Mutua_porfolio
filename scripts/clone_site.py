@@ -9,7 +9,7 @@ import json, os, re, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 ROOT = "https://ashishtewari.in"
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root (script lives in scripts/)
 OUT = os.path.join(HERE, "site")
 SITEMAP_JSON = r"C:\Users\ADMIN\ashishtewari-re\raw\sitemap-urls.json"
 

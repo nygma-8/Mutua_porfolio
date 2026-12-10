@@ -5,7 +5,7 @@ Runs over every site/**/*.html, plus site.webmanifest, llms.txt, robots.txt.
 """
 import glob, json, os, re, shutil
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root (script lives in scripts/)
 SITE = os.path.join(HERE, "site")
 
 # (old, new) — applied in order
